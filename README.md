@@ -5,7 +5,7 @@
 
 
 #live demo
-          :https://github.com/raichalros-glitch/ants-trail-website.git
+          :https://raichalros-glitch.github.io/ants-trail-website/
 
 
 #features 
